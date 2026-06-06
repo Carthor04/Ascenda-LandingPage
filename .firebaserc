@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "nudra-app"
+  },
+  "targets": {
+    "nudra-app": {
+      "hosting": {
+        "ascenda": [
+          "ascenda"
+        ]
+      }
+    }
+  }
+}
