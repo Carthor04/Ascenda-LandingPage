@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nave 33 — Productora & Estudio</title>
+<meta name="description" content="Nave 33 — Productora y estudio profesional para grabar podcast, reels y formatos de contenido. Reserva el estudio o produce tu próximo lanzamiento." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Manrope:wght@300;400;500;600&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============================ NAV ============================ -->
+<nav class="nav" aria-label="Principal">
+  <a class="nav-brand" href="#top" aria-label="Nave 33 — inicio">
+    <img src="assets/nave33-logo-sm.png" alt="Nave 33" />
+    <span class="wordmark">NAVE<span>33</span></span>
+  </a>
+  <div class="nav-links">
+    <a href="#servicios">Servicios</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#trabajo">Trabajo</a>
+    <a href="#estudio">El estudio</a>
+  </div>
+  <div class="nav-cta">
+    <a href="#contacto" class="btn btn-ghost">Presupuesto</a>
+    <a href="#reservar" class="btn btn-primary">Reservar estudio <span class="arr">↗</span></a>
+  </div>
+  <button class="nav-toggle" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="nav-mobile" aria-hidden="true">
+  <a href="#servicios"><span class="num">01</span>Servicios</a>
+  <a href="#proceso"><span class="num">02</span>Proceso</a>
+  <a href="#trabajo"><span class="num">03</span>Trabajo</a>
+  <a href="#estudio"><span class="num">04</span>El estudio</a>
+  <a href="#reservar"><span class="num">05</span>Reservar</a>
+</div>
+
+<!-- ============================ HERO ============================ -->
+<header class="hero" id="top">
+  <div class="hero-stage" id="heroStage">
+    <canvas id="shaderbg" class="hero-shader" aria-hidden="true"></canvas>
+    <canvas id="streak" class="hero-streak" aria-hidden="true"></canvas>
+    <div class="hero-vignette" aria-hidden="true"></div>
+    <canvas id="smoke" class="hero-smoke" aria-hidden="true"></canvas>
+
+    <div class="rocket-anchor" aria-hidden="true">
+      <div class="rocket-layer" id="rocketLayer">
+        <img src="assets/rocket-right.png" class="rocket" id="rocket" alt="" draggable="false" />
+      </div>
+    </div>
+
+    <!-- Overlay 1 — titular -->
+    <div class="hero-copy" id="heroCopy">
+      <h1 class="hero-headline">
+        <span class="ln"><span class="hc" data-i="0">Tu voz no se graba.</span></span>
+        <span class="ln"><span class="outline hc" data-i="1">Se</span></span>
+        <span class="ln"><span class="hc" data-i="2"><em>lanza.</em></span></span>
+      </h1>
+      <p class="lede hc" data-i="3">Productora y estudio para podcast, reels y formatos que merecen una audiencia. Tú llegas con la idea; nosotros nos encargamos de cámara, sonido, set y postproducción. Sales con material listo para publicar.</p>
+      <div class="hero-actions hc" data-i="4">
+        <a href="#reservar" class="btn btn-primary">Reservar el estudio <span class="arr">↗</span></a>
+        <a href="#trabajo" class="btn btn-ghost">Ver trabajo</a>
+      </div>
+      <div class="scroll-cue hc" data-i="5" aria-hidden="true">
+        <span>SCROLL</span>
+        <div class="track"></div>
+      </div>
+    </div>
+
+    <!-- Overlay 2 — prueba social (aparece al hacer scroll) -->
+    <div class="hero-proof" id="heroProof" aria-hidden="true">
+      <div class="proof-ticker">
+        <div class="proof-track">
+          <span>Reels &amp; shorts</span><i>✦</i><span>Marcas</span><i>✦</i><span>Documental</span><i>✦</i><span>Spots</span><i>✦</i><span>Podcasters</span><i>✦</i><span>Branded content</span><i>✦</i><span>Creadores</span><i>✦</i>
+          <span>Reels &amp; shorts</span><i>✦</i><span>Marcas</span><i>✦</i><span>Documental</span><i>✦</i><span>Spots</span><i>✦</i><span>Podcasters</span><i>✦</i><span>Branded content</span><i>✦</i><span>Creadores</span><i>✦</i>
+        </div>
+      </div>
+      <div class="stats" id="heroStats">
+        <div class="stat"><div class="num"><em data-to="320">0</em></div><div class="lbl">Episodios producidos</div></div>
+        <div class="stat"><div class="num"><em data-to="48">0</em></div><div class="lbl">Marcas &amp; creadores</div></div>
+        <div class="stat"><div class="num"><em data-to="12">0</em>M+</div><div class="lbl">Reproducciones</div></div>
+        <div class="stat"><div class="num"><em data-to="4.9" data-dec="1">0</em></div><div class="lbl">Valoración media</div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ========================= PROBLEM ========================= -->
+<section class="section light" id="insight">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow-index">01 — EL PROBLEMA</span>
+        <h2 class="display-lg sec-title">Grabar es fácil.<br/>Que se escuche, no.</h2>
+      </div>
+      <div class="right">
+        <p class="lede">La mayoría de proyectos no mueren por falta de ideas. Mueren en los detalles que nadie ve hasta que es tarde.</p>
+      </div>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-list">
+        <div class="problem-row reveal">
+          <span class="pn">a/</span>
+          <div><h3>El audio te delata</h3><p>Un micro mal puesto y una sala con eco arruinan el mejor contenido. La gente perdona una mala imagen; nunca un mal sonido.</p></div>
+        </div>
+        <div class="problem-row reveal reveal-d1">
+          <span class="pn">b/</span>
+          <div><h3>El montaje se come tu semana</h3><p>Grabar son dos horas. Editar, cortar, subtitular y exportar para cinco plataformas son cinco días que no tienes.</p></div>
+        </div>
+        <div class="problem-row reveal reveal-d2">
+          <span class="pn">c/</span>
+          <div><h3>Improvisar el set se nota</h3><p>Luz de oficina, fondos prestados, cables a la vista. El espectador no sabe explicarlo, pero deja de mirar.</p></div>
+        </div>
+      </div>
+      <div class="reveal reveal-d1">
+        <p class="problem-statement">Un buen contenido con mala producción es <em>una buena idea que nadie termina de ver.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= SOLUTION ========================= -->
+<section class="section" id="solucion">
+  <div class="wrap">
+    <div class="solution-grid">
+      <div class="reveal">
+        <div class="ph tall" data-label="ESTUDIO · PLANO GENERAL — set 4K">
+          <svg class="crosshair" viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="50" y1="0" x2="50" y2="100" stroke="rgba(232,234,238,.12)" stroke-width=".2"/><line x1="0" y1="50" x2="100" y2="50" stroke="rgba(232,234,238,.12)" stroke-width=".2"/></svg>
+        </div>
+      </div>
+      <div class="solution-copy">
+        <span class="kicker">02 — La solución</span>
+        <h2 class="display-lg">Un estudio que ya viene resuelto.</h2>
+        <p class="lede">Llegas, te sientas y empiezas a grabar. Cámaras multicámara, acústica tratada, iluminación de cine y un técnico que se ocupa de todo mientras tú te concentras en lo único que importa: lo que tienes que decir.</p>
+        <div class="solution-points">
+          <div class="solution-point reveal"><span class="mono">01</span><p><strong>Set listo para encender.</strong> Tres configuraciones de cámara, fondos intercambiables y sonido de estudio sin montar nada.</p></div>
+          <div class="solution-point reveal reveal-d1"><span class="mono">02</span><p><strong>Técnico siempre en sala.</strong> Encuadre, niveles y grabación supervisados en directo. Cero sorpresas al exportar.</p></div>
+          <div class="solution-point reveal reveal-d2"><span class="mono">03</span><p><strong>Sales con material publicable.</strong> Episodio completo más cortes verticales listos para Reels, Shorts y TikTok.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= SERVICES ========================= -->
+<section class="section svc-section" id="servicios">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow-index">03 — QUÉ HACEMOS</span>
+        <h2 class="display-lg sec-title">Servicios</h2>
+      </div>
+      <div class="right">
+        <p class="lede">Desde alquilar el estudio una tarde hasta delegar una temporada entera. Tú eliges cuánto sueltas.</p>
+      </div>
+    </div>
+  </div>
+  <div class="svc-tilt" id="svcTilt">
+
+    <figure class="tilt" data-side="L">
+      <div class="tilt-box svc-card svc-card-l">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <span class="svc-idx">S/01</span>
+          <svg class="glyph" viewBox="0 0 48 48" fill="none" stroke="#36c25e" stroke-width="1.5"><rect x="18" y="6" width="12" height="22" rx="6"/><path d="M12 22a12 12 0 0 0 24 0M24 34v8M16 42h16"/></svg>
+          <ul class="svc-feats"><li>Multicámara</li><li>Audio 4K</li><li>Montaje</li></ul>
+        </div>
+      </div>
+    </figure>
+    <figure class="tilt" data-side="R">
+      <div class="tilt-box svc-card svc-card-r">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <h3>Producción de podcast</h3>
+          <p>Graba tu episodio en multicámara con audio de estudio. Nosotros dirigimos, montamos y entregamos.</p>
+        </div>
+      </div>
+    </figure>
+
+    <figure class="tilt" data-side="L">
+      <div class="tilt-box svc-card svc-card-l">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <span class="svc-idx">S/02</span>
+          <svg class="glyph" viewBox="0 0 48 48" fill="none" stroke="#36c25e" stroke-width="1.5"><rect x="8" y="12" width="24" height="24" rx="3"/><path d="M32 20l8-5v18l-8-5z"/></svg>
+          <ul class="svc-feats"><li>9:16</li><li>Subtítulos</li><li>Hooks</li></ul>
+        </div>
+      </div>
+    </figure>
+    <figure class="tilt" data-side="R">
+      <div class="tilt-box svc-card svc-card-r">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <h3>Reels &amp; vertical</h3>
+          <p>Sesiones diseñadas para cortar en vertical. Salen quince piezas de una mañana de grabación.</p>
+        </div>
+      </div>
+    </figure>
+
+    <figure class="tilt" data-side="L">
+      <div class="tilt-box svc-card svc-card-l">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <span class="svc-idx">S/03</span>
+          <svg class="glyph" viewBox="0 0 48 48" fill="none" stroke="#36c25e" stroke-width="1.5"><circle cx="24" cy="24" r="16"/><path d="M24 8v8M24 32v8M8 24h8M32 24h8"/></svg>
+          <ul class="svc-feats"><li>Concepto</li><li>Guion</li><li>Spot</li></ul>
+        </div>
+      </div>
+    </figure>
+    <figure class="tilt" data-side="R">
+      <div class="tilt-box svc-card svc-card-r">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <h3>Branded content</h3>
+          <p>Contenido de marca que no parece anuncio. Concepto, guion, rodaje y entrega lista para campaña.</p>
+        </div>
+      </div>
+    </figure>
+
+    <figure class="tilt" data-side="L">
+      <div class="tilt-box svc-card svc-card-l">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <span class="svc-idx">S/04</span>
+          <svg class="glyph" viewBox="0 0 48 48" fill="none" stroke="#36c25e" stroke-width="1.5"><path d="M6 24h36M14 16l-8 8 8 8M34 16l8 8-8 8"/></svg>
+          <ul class="svc-feats"><li>Color</li><li>Mezcla</li><li>Edición</li></ul>
+        </div>
+      </div>
+    </figure>
+    <figure class="tilt" data-side="R">
+      <div class="tilt-box svc-card svc-card-r">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <h3>Postproducción</h3>
+          <p>¿Ya grabaste? Tráenos el material en bruto y te lo devolvemos color, sonido y ritmo de estreno.</p>
+        </div>
+      </div>
+    </figure>
+
+    <figure class="tilt" data-side="L">
+      <div class="tilt-box svc-card svc-card-l">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <span class="svc-idx">S/05</span>
+          <svg class="glyph" viewBox="0 0 48 48" fill="none" stroke="#36c25e" stroke-width="1.5"><rect x="6" y="10" width="36" height="24" rx="2"/><path d="M16 40h16M24 34v6"/></svg>
+          <ul class="svc-feats"><li>Por horas</li><li>Técnico</li><li>Llave en mano</li></ul>
+        </div>
+      </div>
+    </figure>
+    <figure class="tilt" data-side="R">
+      <div class="tilt-box svc-card svc-card-r">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <h3>Alquiler del set</h3>
+          <p>Reserva el estudio por horas con técnico incluido. Llega, enciende y graba sin montar nada.</p>
+        </div>
+      </div>
+    </figure>
+
+    <figure class="tilt" data-side="L">
+      <div class="tilt-box svc-card svc-card-l">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <span class="svc-idx">S/06</span>
+          <svg class="glyph" viewBox="0 0 48 48" fill="none" stroke="#36c25e" stroke-width="1.5"><path d="M24 6l4 12h12l-10 8 4 12-10-8-10 8 4-12-10-8h12z"/></svg>
+          <ul class="svc-feats"><li>Formato</li><li>Calendario</li><li>Identidad</li></ul>
+        </div>
+      </div>
+    </figure>
+    <figure class="tilt" data-side="R">
+      <div class="tilt-box svc-card svc-card-r">
+        <div class="tilt-bg" aria-hidden="true"></div>
+        <div class="tilt-inner">
+          <h3>Estrategia &amp; formato</h3>
+          <p>Diseñamos el formato, el ritmo de publicación y la línea visual antes de pulsar grabar.</p>
+        </div>
+      </div>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ========================= PROCESS ========================= -->
+<section class="section process" id="proceso">
+  <div class="process-scroll" id="processScroll">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">04 — Cómo trabajamos</span>
+          <h2 class="display-lg sec-title">De la idea a la órbita<br/>en cuatro fases.</h2>
+        </div>
+        <div class="right">
+          <p class="lede">Sin reuniones eternas ni sorpresas de presupuesto. Un proceso claro, cada paso con su fecha.</p>
+        </div>
+      </div>
+    </div>
+    <div class="process-sticky">
+      <div class="wrap process-stage">
+        <div class="process-row" id="processRow">
+          <article class="pcard" data-i="0">
+            <div class="sn">01</div>
+            <div class="sname">Briefing</div>
+            <h3>Despegue</h3>
+            <p>Una llamada de 30 minutos para entender tu formato, tu audiencia y tu objetivo. Salimos con un plan.</p>
+            <span class="dur">~ DÍA 1</span>
+          </article>
+          <article class="pcard" data-i="1">
+            <div class="sn">02</div>
+            <div class="sname">Preproducción</div>
+            <h3>Trayectoria</h3>
+            <p>Guion, escaleta, set y calendario de grabación cerrados. Tú apruebas, nosotros preparamos.</p>
+            <span class="dur">~ DÍAS 2–5</span>
+          </article>
+          <article class="pcard" data-i="2">
+            <div class="sn">03</div>
+            <div class="sname">Grabación</div>
+            <h3>Ignición</h3>
+            <p>Día de estudio. Multicámara, sonido tratado y dirección en sala. Tú solo te ocupas de brillar.</p>
+            <span class="dur">~ DÍA 6</span>
+          </article>
+          <article class="pcard" data-i="3">
+            <div class="sn">04</div>
+            <div class="sname">Entrega</div>
+            <h3>Órbita</h3>
+            <p>Episodio terminado más cortes verticales y miniaturas. Listo para publicar en todas tus plataformas.</p>
+            <span class="dur">~ DÍAS 7–10</span>
+          </article>
+        </div>
+      </div>
+      <div class="process-prog" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= PORTFOLIO ========================= -->
+<section class="section process" id="trabajo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow-index">05 — TRABAJO SELECCIONADO</span>
+        <h2 class="display-lg sec-title">Lanzamientos<br/>recientes.</h2>
+      </div>
+      <div class="right">
+        <p class="lede">Una galaxia de formatos producidos en la nave. Arrastra para orbitar, acerca con el pellizco o los botones, y abre cualquier pieza. Pronto, con fotos reales del portafolio.</p>
+      </div>
+    </div>
+  </div>
+  <div class="gallery3d" id="gallery3d">
+    <canvas id="galaxyCanvas" aria-hidden="true"></canvas>
+    <div class="gallery-zoom" aria-hidden="true">
+      <button class="gz" type="button" data-z="in" aria-label="Acercar">+</button>
+      <button class="gz" type="button" data-z="out" aria-label="Alejar">−</button>
+    </div>
+    <p class="gallery-hint mono" aria-hidden="true"><span>Arrastra</span> para girar · <span>Pellizca / ±</span> para acercar · <span>Clic</span> para abrir</p>
+  </div>
+
+  <div class="g-modal" id="gModal" aria-hidden="true">
+    <div class="g-modal-inner">
+      <button class="g-close" type="button" aria-label="Cerrar">✕</button>
+      <img class="g-modal-img" id="gModalImg" alt="" />
+      <div class="g-modal-body">
+        <span class="g-cat mono" id="gModalCat"></span>
+        <h3 id="gModalTitle"></h3>
+        <p class="g-modal-note">Pieza de muestra — pronto con material real del rodaje.</p>
+        <div class="g-modal-actions">
+          <a class="btn btn-primary" id="gModalLink" href="#contacto">Ver caso <span class="arr">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STORYTELLING / NARRATIVA ===================== -->
+<section class="story" id="estudio">
+  <div class="story-sticky">
+    <div class="story-bg" aria-hidden="true">
+      <canvas id="cosmicCanvas" class="cosmic"></canvas>
+    </div>
+    <div class="story-prog" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="wrap story-words">
+      <p class="story-line on">Entras con una idea<br/>y una mochila.</p>
+      <p class="story-line">Se encienden las luces.<br/>El técnico marca <em>niveles.</em></p>
+      <p class="story-line">Grabas como si llevaras<br/>haciéndolo <em>toda la vida.</em></p>
+      <p class="story-line">Y sales con algo<br/><em>listo para despegar.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= TESTIMONIALS ========================= -->
+<section class="section testi">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow-index">06 — LO QUE DICEN</span>
+        <h2 class="display-lg sec-title">No es solo<br/>una sala.</h2>
+      </div>
+      <div class="right">
+        <p class="lede">Creadores y marcas que dejaron de pelearse con la producción. Reemplaza con tus testimonios reales.</p>
+      </div>
+    </div>
+    <div class="testi-grid">
+      <figure class="quote reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Llegué con un guion y un café. Me fui con cuatro episodios montados y treinta clips. Lo que antes era un mes, ahora es una mañana."</blockquote>
+        <figcaption class="by"><span class="av"></span><span><span class="n">Marta Ruiz</span><br/><span class="r">Host · Señal Abierta</span></span></figcaption>
+      </figure>
+      <figure class="quote reveal reveal-d1">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Probamos tres productoras. Esta es la única donde el sonido sale perfecto sin que tengamos que pedirlo. Eso lo cambia todo."</blockquote>
+        <figcaption class="by"><span class="av"></span><span><span class="n">David Cano</span><br/><span class="r">Head of Brand · Aurora</span></span></figcaption>
+      </figure>
+      <figure class="quote reveal reveal-d2">
+        <div class="stars">★★★★★</div>
+        <blockquote>"El set parece de una serie y el equipo trabaja como si fuera su propio proyecto. Nuestros números de retención subieron desde el primer mes."</blockquote>
+        <figcaption class="by"><span class="av"></span><span><span class="n">Laura Méndez</span><br/><span class="r">Creadora · 240K seguidores</span></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= FINAL CTA ========================= -->
+<section class="section final" id="reservar">
+  <canvas id="hillsCanvas" class="hills-canvas" aria-hidden="true"></canvas>
+  <div class="hills-vignette" aria-hidden="true"></div>
+  <div class="wrap final-inner">
+    <div class="final-rocket-wrap reveal">
+      <div class="final-rocket-glow" aria-hidden="true"></div>
+      <img src="assets/rocket-top.png" class="final-rocket" alt="Nave 33 — lanzamiento" />
+    </div>
+    <div class="final-text">
+      <span class="kicker reveal reveal-d1" style="justify-content:center">07 — Listos para despegar</span>
+      <h2 class="display-xl reveal reveal-d1">Reserva<br/>la <em>nave.</em></h2>
+      <p class="lede reveal reveal-d2">Cuéntanos tu formato y te decimos cómo lo lanzamos. Primera llamada sin coste, plazas de estudio limitadas cada semana.</p>
+      <div class="final-actions reveal reveal-d3" id="contacto">
+        <a href="mailto:hola@nave33.studio" class="btn btn-primary">Reservar el estudio <span class="arr">↗</span></a>
+        <a href="mailto:hola@nave33.studio" class="btn btn-ghost">Pedir presupuesto</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="nav-brand" href="#top"><img src="assets/nave33-logo-sm.png" alt="Nave 33" /><span class="wordmark">NAVE<span>33</span></span></a>
+        <p>Productora y estudio para podcast, reels y formatos que merecen audiencia. Madrid.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegar</h4>
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#trabajo">Trabajo</a>
+        <a href="#reservar">Reservar</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <a href="mailto:hola@nave33.studio">hola@nave33.studio</a>
+        <a href="tel:+34000000000">+34 000 000 000</a>
+        <a href="#top">Calle Ejemplo 33, Madrid</a>
+      </div>
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <a href="#top">Instagram ↗</a>
+        <a href="#top">YouTube ↗</a>
+        <a href="#top">TikTok ↗</a>
+        <a href="#top">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="footer-huge" aria-hidden="true">NAVE<span>33</span></div>
+    <div class="footer-bottom">
+      <span class="mono">© <span id="year">2026</span> NAVE 33 STUDIO · TODOS LOS DERECHOS RESERVADOS</span>
+      <div class="legal">
+        <a href="#top">Privacidad</a>
+        <a href="#top">Cookies</a>
+        <a href="#top">Aviso legal</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/three@0.150.1/build/three.min.js"></script>
+<script src="main.js"></script>
+<script src="hero.js"></script>
+<script src="hills.js"></script>
+<script src="cta-rocket.js"></script>
+<script src="gallery.js"></script>
+<script src="process.js"></script>
+<script src="services-tilt.js"></script>
+<script src="cosmic.js"></script>
+</body>
+</html>
